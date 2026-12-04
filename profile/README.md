@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="banner.png" alt="inaabi — Linux servers, looked after." width="100%">
+  <img src="banner.png" alt="inaabi — Make any Linux server enterprise-grade." width="100%">
 </p>
 
-<h3 align="center">Open-core security and hardening for Linux fleets.</h3>
+<h3 align="center">One agent to scan, tune, harden and run your whole Linux fleet, on the distro you already use.</h3>
 
 <p align="center">
   <a href="https://inaabi.com">inaabi.com</a> ·
@@ -12,7 +12,7 @@
 
 ---
 
-**inaabi** looks at a Linux server, works out what its job actually needs, and takes the rest off — carefully, on your say-so, with a record of every change and a way back.
+**inaabi** makes any Linux server enterprise-grade, no migration to an enterprise distro needed. Less attack surface, a full audit trail, and fleet-wide control. Every change is planned, approved, audited, and reversible.
 
 ```
 $ inaabi scan                         # read-only check
