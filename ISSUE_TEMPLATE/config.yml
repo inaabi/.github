@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: mailto:hello@inaabi.com?subject=inaabi%20security
+    about: Report a vulnerability in private. Do not open a public issue.
+  - name: Product support
+    url: https://inaabi.com/support/
+    about: Account, billing, and product questions. Email support@minakilabs.com.

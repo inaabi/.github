@@ -1,0 +1,40 @@
+name: Question
+description: A question about the product, the docs, or this organization.
+title: "[question] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Account and billing questions are faster at https://inaabi.com/support/.
+        Do not include a token, a key, or a password.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: dropdown
+    id: about
+    attributes:
+      label: This is about
+      options:
+        - The inaabi command
+        - Tune on a distro
+        - Pricing
+        - inaabi.com
+        - This GitHub organization
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: inaabi version
+      description: If you ran the command. Otherwise leave this blank.
+      placeholder: inaabi 0.2.5
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before you submit
+      options:
+        - label: This report has no token, key, or password in it.
+          required: true
