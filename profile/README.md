@@ -32,7 +32,8 @@ $ inaabi tune rollback ... ROLLBACK   # put it all back
 
 | Platform | Status |
 |---|---|
-| Ubuntu 22.04 / 24.04 | Supported |
+| Ubuntu 22.04 LTS (x86_64) | Supported |
+| Ubuntu 24.04 LTS (x86_64 + arm64) | Coming soon, in lab testing |
 | Debian stable | Next |
 | Enterprise Linux 10 | Refused on purpose until ported |
 | Every other major distro | On the way, one at a time, each tested before it ships |
