@@ -47,6 +47,5 @@ Fleet pricing is on the [pricing section](https://inaabi.com/#pricing).
 - [How Tune works](https://inaabi.com/#how), including the staging copy and the audit log
 - [Where Tune runs](https://inaabi.com/#distros)
 - [Support](https://inaabi.com/support/)
-- [The longer product note](https://minakilabs.com/inaabi/)
 
 <sub>inaabi is made by MinakiLabs LLC, Illinois, USA. Research by PacketPaper LLC. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.</sub>
