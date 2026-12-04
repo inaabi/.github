@@ -1,0 +1,52 @@
+name: Bug
+description: The inaabi command, or a page on inaabi.com, did something you did not expect.
+title: "[bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Leave out tokens, keys, passwords, and hostnames that are not needed to see the bug.
+        A vulnerability belongs in email to hello@inaabi.com, not in this form.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you got.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: inaabi version
+      description: The output of `inaabi version`. Write "not installed" if you did not run the command.
+      placeholder: inaabi 0.2.5
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Distro and architecture
+      placeholder: Ubuntu 22.04 x86_64
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: The exact command. Redact tokens.
+      render: shell
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: Include the exit code.
+      render: text
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before you submit
+      options:
+        - label: This report has no token, key, or password in it.
+          required: true
+        - label: This is not a vulnerability. Vulnerabilities go to hello@inaabi.com.
+          required: true

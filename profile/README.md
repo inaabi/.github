@@ -6,38 +6,46 @@
 
 <p align="center">
   <a href="https://inaabi.com">inaabi.com</a> ·
-  <a href="https://x.com/inaabilabs">@inaabilabs</a> ·
-  <a href="mailto:hello@inaabi.com">hello@inaabi.com</a>
+  <a href="https://inaabi.com/#how">How Tune works</a> ·
+  <a href="https://inaabi.com/#distros">Distros</a> ·
+  <a href="https://inaabi.com/#pricing">Pricing</a> ·
+  <a href="https://inaabi.com/support/">Support</a> ·
+  <a href="https://inaabi.com/privacy/">Privacy</a> ·
+  <a href="https://x.com/inaabilabs">@inaabilabs</a>
 </p>
 
----
+<!-- EXAMPLES-LINK: when https://github.com/inaabi/examples is public, add it beside inaabi.com. https://inaabi.com/guides returned 404 on 2026-12-04, so this page does not link there. -->
 
-**inaabi** makes any Linux server enterprise-grade, no migration to an enterprise distro needed. Less attack surface, a full audit trail, and fleet-wide control. Every change is planned, approved, audited, and reversible.
+**inaabi** makes any Linux server enterprise-grade. You keep the distro you already run.
+
+Scan is a read-only check. Tune shows a plan first. Apply runs only on a staging copy, and only after you type `APPLY`. Rollback runs only on a staging copy, and only after you type `ROLLBACK`. The command cannot check that the machine really is a copy. Reporting stays off until a fleet turns it on.
 
 ```
-$ inaabi scan                         # read-only check
-$ inaabi tune plan --workload web     # show what would change
-$ inaabi tune apply ... APPLY         # nothing changes until you type APPLY
-$ inaabi tune rollback ... ROLLBACK   # put it all back
+inaabi scan
+inaabi doctor
+inaabi tune plan --workload web
+inaabi tune apply --workload web --staging-copy APPLY
+inaabi tune rollback --staging-copy ROLLBACK
 ```
 
-### How it works
+`web` is a name you give the job. A plan changes nothing. `inaabi doctor` says whether Tune will accept the machine, and it changes nothing.
 
-- **One open core, everything else is a plugin.** Scan and Tune today; more tools as plugins.
-- **Nothing happens behind your back.** Plans first, typed `APPLY` to change a real server, typed `ROLLBACK` to undo. Every run is audited.
-- **Works offline.** Signed bundles for air-gapped sites. Reporting stays off until you opt in.
-- **Built for fleets.** Enroll servers, roll out policy, and prove what changed across the whole fleet.
+### Where Tune runs
 
-### Where it runs
+Tune is supported on Ubuntu 22.04 x86_64 only; 24.04 support is in progress; EL10 is refused.
 
-| Platform | Status |
-|---|---|
-| Ubuntu 22.04 LTS (x86_64) | Supported |
-| Ubuntu 24.04 LTS (x86_64 + arm64) | Coming soon, in lab testing |
-| Debian stable | Next |
-| Enterprise Linux 10 | Refused on purpose until ported |
-| Every other major distro | On the way, one at a time, each tested before it ships |
+Scan can still run where Tune refuses.
 
----
+### Pricing
+
+Free tier includes apply/rollback on the single machine the operator is logged into. Pro is $20/server/month.
+
+Fleet pricing is on the [pricing section](https://inaabi.com/#pricing).
+
+### Read next
+
+- [How Tune works](https://inaabi.com/#how), including the staging copy and the audit log
+- [Where Tune runs](https://inaabi.com/#distros)
+- [Support](https://inaabi.com/support/)
 
 <sub>inaabi is made by MinakiLabs LLC, Illinois, USA. Research by PacketPaper LLC. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.</sub>
