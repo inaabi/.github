@@ -20,6 +20,8 @@
 
 Scan is a read-only check. Tune shows a plan first. Apply runs only on a staging copy, and only after you type `APPLY`. Rollback runs only on a staging copy, and only after you type `ROLLBACK`. The command cannot check that the machine really is a copy. Reporting stays off until a fleet turns it on.
 
+The command-line tool is not out yet.
+
 ```
 inaabi scan
 inaabi doctor
@@ -48,4 +50,4 @@ Fleet pricing is on the [pricing section](https://inaabi.com/#pricing).
 - [Where Tune runs](https://inaabi.com/#distros)
 - [Support](https://inaabi.com/support/)
 
-<sub>inaabi is made by MinakiLabs LLC, Illinois, USA. Research by PacketPaper LLC. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.</sub>
+<sub>inaabi is made by MinakiLabs LLC, Illinois, USA. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.</sub>
