@@ -19,7 +19,7 @@ body:
       label: This is about
       options:
         - The inaabi command
-        - Tune on a distro
+        - A server
         - Pricing
         - inaabi.com
         - This GitHub organization

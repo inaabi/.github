@@ -22,12 +22,6 @@ Product questions and account questions go to [inaabi.com/support/](https://inaa
 
 ## Copy, if you change a public page
 
-Where a page names where Tune runs, use this sentence and do not soften it:
+One product, Inaabi. Enterprise-grade Linux, $20 per server per month.
 
-> Tune is supported on Ubuntu 22.04 x86_64 only; 24.04 support is in progress; EL10 is refused.
-
-Where a page names the price, use this sentence:
-
-> Free tier includes apply/rollback on the single machine the operator is logged into. Pro is $20/server/month.
-
-Do not claim a certification this project does not hold. FIPS 140 and Common Criteria are not held.
+Do not name a second product. Do not use a free tier as a product name. Do not require a staging copy in the story. Do not write "Inaabi Linux". Do not explain the name. Do not claim round-the-clock support. FIPS 140 and Common Criteria are not held.

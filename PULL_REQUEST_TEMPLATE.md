@@ -6,15 +6,9 @@ Commands run, the distro, and the `inaabi` version. Quote the output that matter
 
 ## Product sentences
 
-If this diff says where Tune runs, it uses this sentence and no softer one:
+Customer-facing copy names one product: Inaabi, enterprise-grade Linux, $20 per server per month.
 
-> Tune is supported on Ubuntu 22.04 x86_64 only; 24.04 support is in progress; EL10 is refused.
-
-If this diff names a price, it uses this sentence:
-
-> Free tier includes apply/rollback on the single machine the operator is logged into. Pro is $20/server/month.
-
-FIPS 140 and Common Criteria are not held. This diff does not claim a certification.
+This diff does not name a second product, a free tier, or a staging-copy requirement. It does not say "Inaabi Linux". It does not explain the name. It does not claim round-the-clock support. FIPS 140 and Common Criteria are not held.
 
 ## Links
 
